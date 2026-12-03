@@ -1,5 +1,8 @@
 package Modelo;
-
+/**
+ * Socio de la biblioteca. Hereda los datos personales de Persona
+ * y agrega el teléfono y el tipo de socio.
+ */
 public class Socio extends Persona implements Registrable {
 
 	private String telefono;
