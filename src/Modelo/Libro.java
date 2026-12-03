@@ -1,5 +1,8 @@
 package Modelo;
-
+/**
+ * Libro del catálogo de la biblioteca: ISBN, título, autor, categoría,
+ * año de publicación y número de ejemplares.
+ */
 public class Libro implements Registrable {
 
 	private String isbn;
