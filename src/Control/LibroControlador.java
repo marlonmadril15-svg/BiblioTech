@@ -129,4 +129,15 @@ public class LibroControlador implements ActionListener {
 			JOptionPane.showMessageDialog(null, "No se encontraron libros.");
 		}
 	}
+
+	/** Devuelve la lista de libros (la usa el control de préstamos). */
+	public ArrayList<Libro> getLibros() {
+		return libros;
+	}
+
+	/** Guarda los libros en el archivo y actualiza la tabla (se usa al prestar o devolver). */
+	public void guardarYMostrar() {
+		Generico.guardarArchivo(libros, ARCHIVO);
+		Generico.llenarTabla(vista.modeloTabla, libros);
+	}
 }

@@ -67,6 +67,10 @@ public class Libro implements Registrable {
 		return ejemplares;
 	}
 
+	public void setEjemplares(int ejemplares) {
+		this.ejemplares = ejemplares;
+	}
+
 	@Override
 	public String toString() {
 		return "Libro [isbn=" + isbn + ", titulo=" + titulo + ", autor=" + autor + "]";

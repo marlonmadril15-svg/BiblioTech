@@ -117,4 +117,9 @@ public class SocioControlador implements ActionListener {
 			JOptionPane.showMessageDialog(null, "No se encontraron socios.");
 		}
 	}
+
+	/** Devuelve la lista de socios (la usa el control de préstamos). */
+	public ArrayList<Socio> getSocios() {
+		return socios;
+	}
 }

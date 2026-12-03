@@ -75,8 +75,9 @@ public class LoginControlador implements ActionListener {
 		VentanaPrincipal principal = new VentanaPrincipal();
 		principal.lblUsuario.setText("  " + usuario.getNombreCompleto() + " (" + usuario.getRol() + ")");
 
-		new SocioControlador(principal.panelSocios);
-		new LibroControlador(principal.panelLibros);
+		SocioControlador socioControlador = new SocioControlador(principal.panelSocios);
+		LibroControlador libroControlador = new LibroControlador(principal.panelLibros);
+		new PrestamoControlador(principal.panelPrestamos, socioControlador.getSocios(), libroControlador);
 
 		if (usuario.esAdministrador()) {
 			new UsuarioControlador(principal.panelUsuarios, usuarios, usuario);
