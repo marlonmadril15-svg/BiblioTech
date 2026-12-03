@@ -1,5 +1,8 @@
 package Modelo;
-
+/**
+ * Usuario que puede iniciar sesión en el sistema. Hereda de Persona
+ * y agrega el nombre de usuario, la clave y el rol (administrador o bibliotecario).
+ */
 public class Usuario extends Persona implements Registrable {
 
 	private String usuario;
