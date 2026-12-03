@@ -1,4 +1,5 @@
 package Vista;
+// Vista: pantalla de registro de socios - Lisbeth Calvachi
 
 import java.awt.BorderLayout;
 import java.awt.GridLayout;
