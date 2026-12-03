@@ -1,0 +1,4 @@
+1712345678;Lisbeth;Calvachi Ramos;lisbeth.calvachi@ups.edu.ec;0991234567;ESTUDIANTE
+1723456789;Steven;Ortiz Casa;steven.ortiz@ups.edu.ec;0982345678;ESTUDIANTE
+1709876543;Daniel;Díaz Ortiz;daniel.diaz@ups.edu.ec;0973456789;DOCENTE
+0504451204;Marlon Alexis;Madril Guerrero;mmadrilg@est.ups.edu.ec;0985880821;ESTUDIANTE

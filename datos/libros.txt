@@ -1,0 +1,5 @@
+9780307474728;Cien años de soledad;Gabriel García Márquez;Literatura;1967;3
+9788420412146;La ciudad y los perros;Mario Vargas Llosa;Literatura;1963;2
+9788408043645;Breve historia del tiempo;Stephen Hawking;Ciencias;1988;1
+9786073155830;Huasipungo;Jorge Icaza;Literatura;1934;2
+9788498381498;El principito;Antoine de Saint Exupery;Infantil;1943;4

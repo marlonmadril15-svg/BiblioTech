@@ -1,0 +1,2 @@
+admin;Admin123*;ADMINISTRADOR;0000000000;Administrador;General;admin@bibliotech.com
+marlon;Marlonmadril20@;BIBLIOTECARIO;0504451205;Marlon Madril;Madril Guerrero;marlonmadril8@gmail.com
