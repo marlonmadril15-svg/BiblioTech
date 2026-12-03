@@ -1,4 +1,5 @@
 package Control;
+// Control: metodos genericos usados por todos los controladores - Steven Ortiz
 
 import java.io.BufferedReader;
 import java.io.File;
