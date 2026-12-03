@@ -1,4 +1,10 @@
 package Modelo;
+ // Modelo: clase abstracta Persona, padre de Socio y Usuario - Denis Cisneros
+
+ /**Clase abstracta con los datos comunes de las personas del sistema.
+  * De ella heredan Socio y Usuario.
+  * /
+
 
 public abstract class Persona {
 
